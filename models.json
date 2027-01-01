@@ -3,7 +3,7 @@
  "attribution": "RigCheck, https://localrigcheck.com",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "note": "File sizes are decimal GB as Hugging Face lists them (all parts). kvBytesPerTokenF16 and the fit rules are RigCheck calculations and assumptions, explained on each page; they are capacity estimates, not tested setups.",
- "generated": "2026-11-09",
+ "generated": "2027-01-01",
  "models": [
   {
    "name": "Qwen-Image-2.1 / Turbo",
@@ -72,7 +72,7 @@
   {
    "name": "Kolibri-1",
    "page": "https://localrigcheck.com/kolibri-1/",
-   "updated": "2026-11-09",
+   "updated": "2026-11-10",
    "sourcesChecked": "2026-10-12",
    "kind": "moe-text",
    "totalParameters": 78103074560,
@@ -84,7 +84,7 @@
   {
    "name": "MiniMax H3",
    "page": "https://localrigcheck.com/minimax-h3/",
-   "updated": "2026-10-25",
+   "updated": "2026-11-10",
    "sourcesChecked": "2026-10-12",
    "kind": "video-audio",
    "originalTaskComponentBytes": {
@@ -564,7 +564,7 @@
   {
    "name": "Qwen3.8-27B",
    "page": "https://localrigcheck.com/qwen-3-8-27b/",
-   "updated": "2026-11-05",
+   "updated": "2026-11-12",
    "sourcesChecked": "2026-10-12",
    "runtime": "llama.cpp (Unsloth GGUF)",
    "layers": 64,
@@ -610,7 +610,7 @@
     {
      "key": "ud_q5_k_xl",
      "label": "UD-Q5_K_XL",
-     "gb": 20.9,
+     "gb": 21,
      "repo": "unsloth/Qwen3.8-27B-GGUF",
      "inputEmbeddingGB": 1.042944,
      "outputWeightsGB": 1.3508608,
@@ -621,7 +621,7 @@
     {
      "key": "ud_q4_k_xl",
      "label": "UD-Q4_K_XL",
-     "gb": 17.6,
+     "gb": 17.7,
      "repo": "unsloth/Qwen3.8-27B-GGUF",
      "inputEmbeddingGB": 0.7151616,
      "outputWeightsGB": 1.042944,
@@ -632,7 +632,7 @@
     {
      "key": "ud_iq4_xs",
      "label": "UD-IQ4_XS",
-     "gb": 14.3,
+     "gb": 14.4,
      "repo": "unsloth/Qwen3.8-27B-GGUF",
      "inputEmbeddingGB": 0.546304,
      "outputWeightsGB": 0.8740864,
@@ -665,7 +665,7 @@
     {
      "key": "ud_q2_k_xl",
      "label": "UD-Q2_K_XL",
-     "gb": 9.8,
+     "gb": 9.9,
      "repo": "unsloth/Qwen3.8-27B-GGUF",
      "inputEmbeddingGB": 0.4171776,
      "outputWeightsGB": 0.7151616,
@@ -676,9 +676,9 @@
     {
      "key": "ud_iq2_xxs",
      "label": "UD-IQ2_XXS",
-     "gb": 7.3,
+     "gb": 7.2,
      "repo": "unsloth/Qwen3.8-27B-GGUF",
-     "inputEmbeddingGB": 0.4171776,
+     "inputEmbeddingGB": 0.3277824,
      "outputWeightsGB": 0.546304,
      "tiedOutput": false,
      "blockCount": 64,

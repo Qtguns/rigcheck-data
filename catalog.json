@@ -650,7 +650,7 @@
   {
    "url": "/kolibri-1/",
    "name": "Kolibri-1",
-   "updated": "2026-11-09",
+   "updated": "2026-11-10",
    "checked": "2026-10-12",
    "subpages": [],
    "id": "kolibri-1",
@@ -713,7 +713,7 @@
      "status": "patched",
      "requires": "independent Hob-forge patch, Q4_K_M GGUF",
      "evidence": "https://huggingface.co/Hob-forge/Kolibri-1-GGUF",
-     "read": "2026-10-12"
+     "read": "2026-11-10"
     }
    ],
    "license": {
@@ -759,7 +759,7 @@
     },
     {
      "key": "llama.cpp",
-     "value": "requires a custom llama.cpp patch",
+     "value": "recipe on a patched llama.cpp build",
      "ev": "community",
      "src": 2
     },
@@ -930,7 +930,7 @@
   {
    "url": "/minimax-h3/",
    "name": "MiniMax H3",
-   "updated": "2026-10-25",
+   "updated": "2026-11-10",
    "checked": "2026-10-12",
    "subpages": [],
    "id": "minimax-h3",
@@ -1536,7 +1536,7 @@
   {
    "url": "/qwen-3-8-27b/",
    "name": "Qwen3.8-27B",
-   "updated": "2026-11-09",
+   "updated": "2026-11-12",
    "checked": "2026-10-12",
    "subpages": [],
    "id": "qwen-3-8-27b",
